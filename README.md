@@ -11,7 +11,7 @@
 
 ## About Me
 
-Hi! I'm **Megan Hinlo**. I am a Senior High School student in the Pre-Computer Science strand who enjoys figuring out how logic and code work together. In college, I hope to take **[Computer Science / Information Technology / your chosen course]** and continue building practical problem-solving skills.
+Hi! I'm **Megan Hinlo**. I am a Senior High School student in the Pre-Computer Science strand who trying to figuring out how logic and code work together. In college, I hope to take **[Computer Science / Information Technology / your chosen course]** despite I still lack of memorizing the codes and still unfamiliar about it.
 
 ---
 
@@ -40,7 +40,7 @@ Hi! I'm **Megan Hinlo**. I am a Senior High School student in the Pre-Computer S
 
 ### Before and after
 Before this strand, I thought programming was just typing fast like in movies and memorizing everything without mistakes.
-Now, programming for me is a slow, step-by-step process of problem-solving, reading error messages, and fixing broken logic until the code finally works.
+Now, programming for me is a slow, like it's hard for me to familiarize the codes. I tried but I guess my best isnt good enough.
 
 ### The program I'm proudest of
 I am proudest of **`[YourBestProgram.java]`** because it took several tries to fix the logic, and seeing it finally run without errors felt rewarding.
@@ -82,7 +82,7 @@ I am proudest of **`[YourBestProgram.java]`** because it took several tries to f
 ## Final Reflection
 
 ### Did Pre-CS help me choose my college course?
-Yes, Pre-CS gave me a real taste of what coding actually feels like. Struggling with errors and slowly figuring them out showed me the reality of programming beyond just theory. **[Edit this sentence to match your honest choice: e.g., It made me more sure about taking CS/IT because I enjoy the challenge of solving problems, OR It showed me that I prefer another course, and discovering that early helped me choose better.]**
+Yes, Pre-CS gave me a real taste of what coding actually feels like. Struggling with errors and slowly figuring them out showed me the reality of programming. **[Edit this sentence to match your honest choice: e.g., It made me more sure about taking CS/IT because I enjoy the challenge of solving problems, OR It showed me that I prefer another course, and discovering that early helped me choose better.]**
 
 > There is no wrong answer here. Finding out that programming is not for you is just as useful as finding out it is.
 
