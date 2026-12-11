@@ -11,7 +11,7 @@
 
 ## About Me
 
-Hi! I'm **Megan Hinlo**. I am a Senior High School student in the Pre-Computer Science strand who trying to figuring out how logic and code work together. In college, I hope to take **[Computer Science / Information Technology / your chosen course]** despite I still lack of memorizing the codes and still unfamiliar about it.
+Hi! I'm **Megan Hinlo**. I am a Senior High School student in the Pre-Computer Science strand who trying to figuring out how logic and code work together. In college, I hope to take **[Computer Science / Information Technology / Multimedia]** despite I still lack of memorizing the codes and still unfamiliar about it.
 
 ---
 
@@ -45,25 +45,25 @@ Now, programming for me is a slow, like it's hard for me to familiarize the code
 ### The program I'm proudest of
 I am proudest of **`[HelloWorld!.java]`** because it's easier for me.
 ### The program that almost made me give up
-**`[.java]`** almost made me give up because it's alot and it's hard for me.
+**`[SchoolCoopItem.java]`** almost made me give up because it's alot and it's hard for me.
 
 ---
 
 ## What I Learned in Each Topic
 
 ### Topic 1: Java Basics
-- **What I learned:** I learned how to set up a Java class, declare variables with the right data types, format output, and take user input using `Scanner`.
-- **What was hard, and what helped:** Remembering semicolons and fixing syntax errors in **[WW1 / ST1 / Activity Name]** was frustrating at first. Reading the compiler error line numbers carefully helped me fix my mistakes.
+- **What I learned:** I learned how to set up a Java class, declare variables with the right data types, format output, and take user input using scanner.
+- **What was hard, and what helped:** It was hard for me to remember the specific codes for the java. Reading the compiler error line numbers carefully helped me fix my mistakes.
 - **My best program here:** [None](01-Java-Basics/YourFile1.java)
 
 ### Topic 2: Control Structures
 - **What I learned:** I learned how to control program flow using `if-else`, `switch`, and different loops like `for` and `while`.
-- **What was hard, and what helped:** Getting stuck in infinite loops and tracing nested loops during **[WW2]** was difficult. Writing the values down on scratch paper helped me see where my loop conditions went wrong.
+- **What was hard, and what helped:** Getting stuck in infinite loops and tracing nested loops all the time. Writing the values down on scratch paper helped me see where my loop conditions went wrong but my progress is still low.
 - **My best program here:** [None](02-Control-Structures/YourFile2.java)
 
 ### Topic 3: Methods and Arrays
 - **What I learned:** I learned how to break long code into reusable methods and store multiple values inside one-dimensional arrays.
-- **What was hard, and what helped:** Avoiding `ArrayIndexOutOfBoundsException` and passing the right parameters in **[Activity Name]** took patience. Double-checking array lengths and index numbers before running the code helped prevent crashes.
+- **What was hard, and what helped:** Avoiding `ArrayIndexOutOfBoundsException` and took patience a little. Double-checking array lengths and index numbers before running the code helped prevent crashes.
 - **My best program here:** [None](03-Methods-and-Arrays/YourFile3.java)
 
 ### Topic 4: Classes and Objects
