@@ -68,12 +68,12 @@ I am proudest of **`[HelloWorld!.java]`** because it's easier for me.
 
 ### Topic 4: Classes and Objects
 - **What I learned:** I learned how object-oriented programming works by creating classes, constructors, objects, and private attributes with getters and setters.
-- **What was hard, and what helped:** Understanding how separate classes connect to the main program in **[Activity Name]** was confusing at first. Drawing a quick list of each class's attributes and methods helped me organize my code.
+- **What was hard, and what helped:** Understanding how separate classes connect to the main program and it was very confusing at. Drawing a quick list of each class's attributes and methods helped me organize my code.
 - **My best program here:** [None](04-Classes-and-Objects/YourFile4.java)
 
 ### Topic 5: Inheritance
 - **What I learned:** I learned how child classes inherit features from parent classes using `extends`, `super`, and method overriding.
-- **What was hard, and what helped:** Deciding which code belonged in the superclass versus the subclass during **[Activity Name]** was tricky. Reviewing how `super()` calls the parent constructor helped everything make sense.
+- **What was hard, and what helped:** Deciding which code belonged in the superclass despite it's tricky for me.
 - **My best program here:** [None](05-Inheritance/YourFile5.java)
 
 ---
@@ -81,9 +81,9 @@ I am proudest of **`[HelloWorld!.java]`** because it's easier for me.
 ## Final Reflection
 
 ### Did Pre-CS help me choose my college course?
-Yes, Pre-CS gave me a real taste of what coding actually feels like. Struggling with errors and slowly figuring them out showed me the reality of programming. **[Edit this sentence to match your honest choice: e.g., It made me more sure about taking CS/IT because I enjoy the challenge of solving problems, OR It showed me that I prefer another course, and discovering that early helped me choose better.]**
+Yes, Pre-CS gave me a real taste of what coding actually feels like. Struggling with errors and slowly figuring them out showed me the reality of programming. I choose Pre-Cs because I liked coding a little and now I was struggling to remember the small details. I actually like coding, it's just that I'm not good enough to understand the lessons clearly despite listening, I never was. **[Edit this sentence to match your honest choice: e.g., It made me more sure about taking CS/IT because I enjoy the challenge of solving problems, OR It showed me that I prefer another course, and discovering that early helped me choose better.]**
 
 > There is no wrong answer here. Finding out that programming is not for you is just as useful as finding out it is.
 
 ### My advice to an incoming Grade 11 Pre-CS learner
-You will get stuck on red error lines, and that is completely normal. Do not panic when your code fails on the first try. Read the error message, trace your logic slowly, and ask questions when you are stuck. Never copy code you do not understand, because the struggle is what actually teaches you how to code.
+You will get stuck on red error lines, and that is completely normal. Do not panic when your code fails on the first try. Ask questions when you are stuck. 
