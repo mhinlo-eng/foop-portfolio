@@ -43,10 +43,9 @@ Before this strand, I thought programming was just typing fast like in movies an
 Now, programming for me is a slow, like it's hard for me to familiarize the codes. I tried but I guess my best isnt good enough.
 
 ### The program I'm proudest of
-I am proudest of **`[YourBestProgram.java]`** because it took several tries to fix the logic, and seeing it finally run without errors felt rewarding.
-
+I am proudest of **`[HelloWorld!.java]`** because it's easier for me.
 ### The program that almost made me give up
-**`[YourHardestProgram.java]`** almost made me give up because one small mistake kept breaking my output, and I had to trace my variables line by line before finding the bug.
+**`[.java]`** almost made me give up because it's alot and it's hard for me.
 
 ---
 
@@ -55,27 +54,27 @@ I am proudest of **`[YourBestProgram.java]`** because it took several tries to f
 ### Topic 1: Java Basics
 - **What I learned:** I learned how to set up a Java class, declare variables with the right data types, format output, and take user input using `Scanner`.
 - **What was hard, and what helped:** Remembering semicolons and fixing syntax errors in **[WW1 / ST1 / Activity Name]** was frustrating at first. Reading the compiler error line numbers carefully helped me fix my mistakes.
-- **My best program here:** [YourFile1.java](01-Java-Basics/YourFile1.java)
+- **My best program here:** [None](01-Java-Basics/YourFile1.java)
 
 ### Topic 2: Control Structures
 - **What I learned:** I learned how to control program flow using `if-else`, `switch`, and different loops like `for` and `while`.
-- **What was hard, and what helped:** Getting stuck in infinite loops and tracing nested loops during **[WW2 / PT1 / Activity Name]** was difficult. Writing the values down on scratch paper helped me see where my loop conditions went wrong.
-- **My best program here:** [YourFile2.java](02-Control-Structures/YourFile2.java)
+- **What was hard, and what helped:** Getting stuck in infinite loops and tracing nested loops during **[WW2]** was difficult. Writing the values down on scratch paper helped me see where my loop conditions went wrong.
+- **My best program here:** [None](02-Control-Structures/YourFile2.java)
 
 ### Topic 3: Methods and Arrays
 - **What I learned:** I learned how to break long code into reusable methods and store multiple values inside one-dimensional arrays.
 - **What was hard, and what helped:** Avoiding `ArrayIndexOutOfBoundsException` and passing the right parameters in **[Activity Name]** took patience. Double-checking array lengths and index numbers before running the code helped prevent crashes.
-- **My best program here:** [YourFile3.java](03-Methods-and-Arrays/YourFile3.java)
+- **My best program here:** [None](03-Methods-and-Arrays/YourFile3.java)
 
 ### Topic 4: Classes and Objects
 - **What I learned:** I learned how object-oriented programming works by creating classes, constructors, objects, and private attributes with getters and setters.
 - **What was hard, and what helped:** Understanding how separate classes connect to the main program in **[Activity Name]** was confusing at first. Drawing a quick list of each class's attributes and methods helped me organize my code.
-- **My best program here:** [YourFile4.java](04-Classes-and-Objects/YourFile4.java)
+- **My best program here:** [None](04-Classes-and-Objects/YourFile4.java)
 
 ### Topic 5: Inheritance
 - **What I learned:** I learned how child classes inherit features from parent classes using `extends`, `super`, and method overriding.
 - **What was hard, and what helped:** Deciding which code belonged in the superclass versus the subclass during **[Activity Name]** was tricky. Reviewing how `super()` calls the parent constructor helped everything make sense.
-- **My best program here:** [YourFile5.java](05-Inheritance/YourFile5.java)
+- **My best program here:** [None](05-Inheritance/YourFile5.java)
 
 ---
 
